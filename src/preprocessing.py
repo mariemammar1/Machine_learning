@@ -1,0 +1,1 @@
+df["Age"].fillna(df["Age"].median(), inplace=True)
